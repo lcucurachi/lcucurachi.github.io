@@ -518,6 +518,44 @@ p {
   color: #fb866a;
 }
 
+.skill-category {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    align-items: start;
+    gap: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.skill-category h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.skill-category ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-category li {
+    margin: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .skill-category {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+
+
 @media (max-width: 767.98px) {
   .sidebar-wrapper {
     position: static;
